@@ -1,5 +1,7 @@
 # policy-qa: staff questions answered from the handbook, with the exact paragraph quoted
 
+[![tests](https://github.com/enxo7899/policy-qa/actions/workflows/pages.yml/badge.svg)](https://github.com/enxo7899/policy-qa/actions/workflows/pages.yml) [![live demo](https://img.shields.io/badge/live_demo-open-1d5a3b)](https://enxo7899.github.io/policy-qa/) [![licence: MIT](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
+
 Staff waste time searching the handbook and give each other inconsistent answers. This answers in one second, quotes the paragraph it used with its section number, and says "I don't know, ask HR" instead of guessing. Accuracy is measured on questions it was never tuned on.
 
 **▶ Live demo: https://enxo7899.github.io/policy-qa/** (click a suggested question, then try the "Try to trick it" list)
